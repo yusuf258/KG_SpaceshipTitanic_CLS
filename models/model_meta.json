@@ -1,0 +1,27 @@
+{
+  "model_name": "XGBoost",
+  "cv_accuracy": 0.8142175277645247,
+  "numeric_features": [
+    "Age",
+    "CabinNum",
+    "GroupSize",
+    "RoomService",
+    "FoodCourt",
+    "ShoppingMall",
+    "Spa",
+    "VRDeck",
+    "TotalSpend",
+    "LogTotalSpend",
+    "HasSpend",
+    "CryoSleep",
+    "VIP",
+    "CryoAndSpend"
+  ],
+  "categorical_features": [
+    "HomePlanet",
+    "Destination",
+    "Deck",
+    "Side",
+    "AgeGroup"
+  ]
+}
